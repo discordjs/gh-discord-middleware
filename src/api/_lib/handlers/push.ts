@@ -32,13 +32,13 @@ export function getPushRewriteTarget(event: PushEvent): string {
 
 	for (const commit of event.commits) {
 		for (const name of AppNames) {
-			if (checkModified(`apps/${name}`, commit)) {
+			if (checkModified(`apps/${name}/`, commit)) {
 				targets.add(name);
 			}
 		}
 
 		for (const name of PackageNames) {
-			if (checkModified(`packages/${name}`, commit)) {
+			if (checkModified(`packages/${name}/`, commit)) {
 				targets.add(name);
 			}
 		}
