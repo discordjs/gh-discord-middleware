@@ -47,7 +47,7 @@
 		"rimraf": "^6.1.4",
 		"typescript": "npm:@typescript/typescript6@6.0.2",
 		"typescript-eslint": "^8.73.0",
-		"vercel": "^66.4.0"
+		"vercel": "^68.0.0"
 	},
 	"packageManager": "yarn@4.18.1"
 }
