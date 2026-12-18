@@ -1263,6 +1263,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@octokit/openapi-types@npm:^30.0.0":
+  version: 30.0.0
+  resolution: "@octokit/openapi-types@npm:30.0.0"
+  checksum: 10/c6e8928b1cc08b480d696656c312c88c5c060fdd81de47e7d131d72ffaa9b50307b8480bd64428feb6d5c0121a0b9d1373e996ab00c1e4af4f3cc6093d54869b
+  languageName: node
+  linkType: hard
+
 "@octokit/request-error@npm:^7.1.2":
   version: 7.1.2
   resolution: "@octokit/request-error@npm:7.1.2"
@@ -1292,6 +1299,15 @@ __metadata:
   dependencies:
     "@octokit/openapi-types": "npm:^29.0.1"
   checksum: 10/40cdc058e18295d838f7f0680bf839d7622fe23e1467166a9d2df4b3a8dff995f088c3f132b0b789fb27213647f6dc3a84f286c099de5c4a5a0b858fb07b4e55
+  languageName: node
+  linkType: hard
+
+"@octokit/types@npm:^19.0.0":
+  version: 19.0.0
+  resolution: "@octokit/types@npm:19.0.0"
+  dependencies:
+    "@octokit/openapi-types": "npm:^30.0.0"
+  checksum: 10/b55b56983b5e3fb38901b367f7f097e0bbec92d908c14376a9c18a327c10fa063ec1fffee646119f1e60fbd85904fc168542183b2d2f8ab33499a4483efe985f
   languageName: node
   linkType: hard
 
@@ -5943,7 +5959,7 @@ __metadata:
   dependencies:
     "@octokit/request": "npm:^10.0.16"
     "@octokit/request-error": "npm:^7.1.2"
-    "@octokit/types": "npm:^18.0.0"
+    "@octokit/types": "npm:^19.0.0"
     "@octokit/webhooks-methods": "npm:^6.0.0"
     "@octokit/webhooks-types": "npm:^7.6.1"
     "@types/estree": "npm:^1.0.10"
